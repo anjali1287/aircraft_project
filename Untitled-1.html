@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>More Anjali - Portfolio</title>
+  <style>
+    /* Simple, clean styling — edit as you like */
+    :root{font-family: Inter, system-ui, -apple-system, sans-serif; color:#222}
+    body{max-width:900px;margin:32px auto;padding:24px;border:1px solid #eee;border-radius:8px;background:#fff}
+    header{text-align:center;margin-bottom:28px}
+    header img{width:72px;height:72px;object-fit:contain}
+    h1{margin:8px 0;font-size:28px}
+    h2{font-size:20px;margin-top:22px}
+    p{line-height:1.5}
+    .skills{display:flex;gap:24px;flex-wrap:wrap}
+    .card{flex:1;min-width:220px}
+    ul, ol{margin-left:20px}
+    .project{margin-bottom:12px}
+    footer{margin-top:30px;border-top:1px dashed #eee;padding-top:12px;text-align:center}
+    a{color:#0a66c2;text-decoration:none}
+    .meta{font-size:13px;color:#555}
+  </style>
+</head>
+<body>
+  <!-- Replace "Your Name" and all placeholder text with your real info -->
+  <header>
+    <!-- Optional logo: remove or replace src -->
+    <img src="" alt="logo" />
+    <h1>Your Name</h1>
+    <p class="meta">Web Developer • Programmer • Student</p>
+  </header>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2>About Me</h2>
+    <h3>About Me</h3>
+    <p>
+      Hello — I'm <strong>Your Name</strong>. I am a (your year/role) with a background in (brief background — e.g., Computer Science, self-taught web development).
+      I enjoy building small web apps, solving problems with code, and learning new technologies. My strengths include attention to detail, teamwork, and rapid learning.
+    </p>
+  </section>
+
+  <!-- Skills and Interests -->
+  <section id="skills">
+    <h2>Skills & Interests</h2>
+    <div class="skills">
+      <div class="card">
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>HTML5, CSS3, JavaScript</li>
+          <li>Python (Pandas, NumPy), SQL</li>
+          <li>Git, GitHub, basic Linux</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Frameworks & Tools</h3>
+        <ul>
+          <li>React (basics), Bootstrap/Tailwind (styling)</li>
+          <li>Jupyter, VS Code</li>
+          <li>scikit-learn (intro to ML)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Interests</h3>
+        <ol>
+          <li>Web development</li>
+          <li>Data science & machine learning</li>
+          <li>Open-source contribution / reading tech blogs</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <h3>Project 1: Personal Portfolio Website</h3>
+      <p>Brief description: A single-page responsive website showcasing my resume, projects and contact details. Built with HTML, CSS and a little JavaScript.</p>
+      <p>Link: <a href="#" target="_blank" rel="noopener">View project (replace with your link)</a></p>
+    </article>
+
+    <article class="project">
+      <h3>Project 2: Salary Prediction Model</h3>
+      <p>Brief description: A regression model that predicts salaries based on experience and education. Trained using scikit-learn and evaluated with RMSE and R².</p>
+      <p>Link: <a href="#" target="_blank" rel="noopener">GitHub repo (replace with your link)</a></p>
+    </article>
+
+    <article class="project">
+      <h3>Project 3: Task Manager App</h3>
+      <p>Brief description: A small CRUD web app to manage tasks. Demonstrates local storage usage and dynamic DOM updates.</p>
+      <p>Link: <a href="#" target="_blank" rel="noopener">Live demo or repo</a></p>
+    </article>
+  </section>
+
+  <!-- Contact Information -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>If you'd like to get in touch, email me at <a href="mailto:your.email@example.com">your.email@example.com</a>.</p>
+    <p>Find me on: <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener">LinkedIn</a> • <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a></p>
+  </section>
+
+  <footer>
+    <p class="meta">© <span id="year"></span> Your Name. Built with HTML &amp; CSS.</p>
+  </footer>
+
+  <script>
+    // small script to set year and enhance accessibility
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
